@@ -1,0 +1,81 @@
+=== Luma Lantern local chain demo (gnodev, gno v1.8.1) ===
+Realm: gno.land/r/g1c60h0z8k778kvn2r8kst63w7yjn2s2t346ek48/lumalantern
+
+$ gnokey maketx call -func RegisterSeries -args Portal Terakhir di Hutan Luma -args fantasy shorts  (key: lumacreator)
+(1 int)
+
+
+OK!
+GAS WANTED: 10000000
+GAS USED:   3472190
+HEIGHT:     3
+STORAGE DELTA:  1680 bytes
+STORAGE FEE:    168000ugnot
+TOTAL TX COST:  178000ugnot
+EVENTS:     [{"type":"RegisterSeries","attrs":[{"key":"id","value":"1"},{"key":"owner","value":"g1c60h0z8k778kvn2r8kst63w7yjn2s2t346ek48"},{"key":"name","value":"Portal Terakhir di Hutan Luma"}],"pkg_path":"gno.land/r/g1c60h0z8k778kvn2r8kst63w7yjn2s2t346ek48/lumalantern"},{"bytes_delta":1680,"fee_delta":{"denom":"ugnot","amount":168000},"pkg_path":"gno.land/r/g1c60h0z8k778kvn2r8kst63w7yjn2s2t346ek48/lumalantern"}]
+INFO:       
+TX HASH:    oKNmQxMZGJ+YmMddbpzZk26oH1FPwWzZqAuxm7cIht0=
+
+$ gnokey maketx call -func PublishEpisode -args 1 -args The Shard Remembers -args https://www.youtube.com/@satria -args sha256-demo-episode-13  (key: lumacreator)
+(1 int)
+
+
+OK!
+GAS WANTED: 10000000
+GAS USED:   4410098
+HEIGHT:     5
+STORAGE DELTA:  1678 bytes
+STORAGE FEE:    167800ugnot
+TOTAL TX COST:  177800ugnot
+EVENTS:     [{"type":"PublishEpisode","attrs":[{"key":"series","value":"1"},{"key":"episode","value":"1"},{"key":"number","value":"1"},{"key":"streak","value":"1"}],"pkg_path":"gno.land/r/g1c60h0z8k778kvn2r8kst63w7yjn2s2t346ek48/lumalantern"},{"bytes_delta":1678,"fee_delta":{"denom":"ugnot","amount":167800},"pkg_path":"gno.land/r/g1c60h0z8k778kvn2r8kst63w7yjn2s2t346ek48/lumalantern"}]
+INFO:       
+TX HASH:    chEZPyDk9WoFYSxLzlXY0lIMkXiYM2Y62FU+8t68LWA=
+
+$ gnokey maketx call -func LightLantern -args 1  (key: lumaviewer)
+(1 int)
+
+
+OK!
+GAS WANTED: 10000000
+GAS USED:   3490920
+HEIGHT:     7
+STORAGE DELTA:  171 bytes
+STORAGE FEE:    17100ugnot
+TOTAL TX COST:  27100ugnot
+EVENTS:     [{"type":"LightLantern","attrs":[{"key":"episode","value":"1"},{"key":"voter","value":"g1qjf694qs3uvyj4ps8vegynuutaav3fkjtrfjsx"}],"pkg_path":"gno.land/r/g1c60h0z8k778kvn2r8kst63w7yjn2s2t346ek48/lumalantern"},{"bytes_delta":171,"fee_delta":{"denom":"ugnot","amount":17100},"pkg_path":"gno.land/r/g1c60h0z8k778kvn2r8kst63w7yjn2s2t346ek48/lumalantern"}]
+INFO:       
+TX HASH:    eWHU27yx6S7vTOlk/ZTQUFLeKGXOLLGozR9dL+nX1qQ=
+
+=== Render board (qrender) ===
+height: 0
+data: # Luma Lantern
+
+A daily-episode streak board for independent creators. One episode per UTC day, streak tracked on-chain, viewers light a lantern on episodes they liked. No token, no money in the realm, just proof you showed up.
+
+Series: 1 | Episodes: 1
+
+| # | Series | Genre | Episodes | Streak | Best | Lanterns |
+|---|---|---|---|---|---|---|
+| 1 | [Portal Terakhir di Hutan Luma](?path=s/1) | fantasy shorts | 1 | 1 | 1 | 1 |
+
+Realm: `gno.land/r/g1c60h0z8k778kvn2r8kst63w7yjn2s2t346ek48/lumalantern`
+
+
+=== Render series page s/1 ===
+height: 0
+data: # Portal Terakhir di Hutan Luma
+
+Genre: fantasy shorts | Owner: `g1c60h0z8k778kvn2r8kst63w7yjn2s2t346ek48`
+
+Episodes: 1 | Current streak: 1 day(s) | Best streak: 1 | Lanterns: 1
+
+- Ep.1 [The Shard Remembers](https://www.youtube.com/@satria) - lanterns: 1, hash `sha256-demo-episode-13`, block 5
+
+[Back to the board](?path=)
+
+
+=== SeriesStats(1) ===
+height: 0
+data: ("1|Portal Terakhir di Hutan Luma|fantasy shorts|g1c60h0z8k778kvn2r8kst63w7yjn2s2t346ek48|1|1|1|1|20797" string)
+gnoweb HTML saved: 57858 bytes
+=== demo done ===
