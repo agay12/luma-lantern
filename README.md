@@ -45,15 +45,11 @@ Working and verified locally on 11 Dec 2026 with the Gno v1.8.1 toolchain:
   pages render with the right numbers. Transcript in
   `demo/local-demo.txt`.
 
-Not done yet:
-
-- Onyx testnet deployment. The deployer address is
-  `g1c60h0z8k778kvn2r8kst63w7yjn2s2t346ek48` and the realm path will be
-  `gno.land/r/g1c60h0z8k778kvn2r8kst63w7yjn2s2t346ek48/lumalantern`.
-  It is waiting on testnet GNOT from the faucet (https://faucet.gno.land,
-  pick Onyx, the faucet has a captcha so a human has to click it).
-  `scripts/deploy-onyx.sh` does the deploy once the address is funded.
-  This section gets updated with the live link and tx hash after that.
+Deployed on Onyx testnet on 11 Dec 2026:
+https://onyx.testnets.gno.land/r/g1c60h0z8k778kvn2r8kst63w7yjn2s2t346ek48/lumalantern
+Deploy tx hash KYDz8xWaW6U+/vGrbXVHcEty8VhDuHh2oHlTb1/yxVk=, first series
+"Portal Terakhir di Hutan Luma" registered on-chain as series 1.
+Demo video: https://youtu.be/wLm3gpxCGI0
 
 Known limits: series and episodes are kept in slices with linear scans,
 fine for a board this size, would want an AVL tree if it ever got big.
